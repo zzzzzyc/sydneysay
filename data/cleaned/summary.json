@@ -1,0 +1,49 @@
+{
+  "input_records": 1115,
+  "fully_read_records": 1115,
+  "cleaned_records": 750,
+  "persona_candidates": 332,
+  "review_records": 265,
+  "excluded_records": 100,
+  "exact_duplicate_records_removed": 1,
+  "duplicate_kind_counts": {
+    "exact_dialogue": 1
+  },
+  "retained_messages": 6120,
+  "retained_assistant_messages": 3060,
+  "cropped_records": 207,
+  "category_counts": {
+    "persona": 252,
+    "general": 418,
+    "mixed": 80
+  },
+  "inline_citation_policy": "Preserved from original text; never remove a grammatical source reference.",
+  "exact_editorial_deletions": 185,
+  "worker_decision_counts": [
+    {
+      "exclude": 37,
+      "keep": 241,
+      "review": 94
+    },
+    {
+      "keep": 252,
+      "exclude": 28,
+      "review": 92
+    },
+    {
+      "exclude": 34,
+      "keep": 258,
+      "review": 79
+    }
+  ],
+  "original_sha256": "6fc8a8943a3be55606b06ae8e5f9d36fd8cebc5d7e2096afd9b141018e338b31",
+  "review_scope": "Full semantic reading of archived text and notes by three GPT-6 Luna agents; not a new OCR or source-authenticity audit.",
+  "repair_candidates_reviewed": 364,
+  "sol_repaired_records": 47,
+  "augmented_records": 797,
+  "repair_decision_counts": {
+    "skip": 317,
+    "repaired": 47
+  },
+  "repair_scope": "Sol triaged Luna-flagged records; repaired small recoverable gaps after full context reading. Synthetic additions are explicitly marked and kept separate."
+}

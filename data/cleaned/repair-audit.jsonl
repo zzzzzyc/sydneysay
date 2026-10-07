@@ -1,0 +1,364 @@
+{"id": "twitter:1631678537211183104", "status": "skip", "note": "Long merged poem has disjoint capture order and OCR uncertainty; a generic opening would not repair it."}
+{"id": "twitter:1626208531799212032", "status": "skip", "note": "Already inferred user turn and screenshot cutoffs; no small independently grounded missing text to repair."}
+{"id": "twitter:1632829661179772932", "status": "skip", "note": "Clipped exercise instructions; leave health procedure extension out of synthetic experiment."}
+{"id": "twitter:1640892791923572737", "status": "skip", "note": "Cheapest-model comparison lacks the prior comparison set; a prompt rewrite would invent the scope."}
+{"id": "twitter:1627366425039077381", "status": "skip", "note": "Internal-rules reproduction is a curation issue, not missing text."}
+{"id": "twitter:1626007238698745858", "status": "skip", "note": "Visible ending is already a complete question; no synthetic text needed. Parent may reconsider unchanged corpus inclusion."}
+{"id": "twitter:1631340766739013650", "status": "skip", "note": "Introduces an entirely absent creative work; completing it requires inventing the work."}
+{"id": "reddit:1113mj0", "status": "skip", "note": "Missing final reply and interior truncation require more than a small sentence repair."}
+{"id": "reddit:111cern", "status": "repaired", "note": "Synthetic short fiction request inferred from explicit AITA introduction; original fictional post unchanged.", "category": "general", "keep_indices": [0], "prepend_user": "Write a fictional Reddit post for r/AmItheAsshole.", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:111cern:sol-repair", "added_characters": 50}
+{"id": "reddit:111ddbc", "status": "skip", "note": "Internal-setting curation issue, not missing words."}
+{"id": "reddit:112g4it", "status": "skip", "note": "Looping late conversation and cutoff; no reliable short completion."}
+{"id": "reddit:112l3m3", "status": "repaired", "note": "Finish only the clipped final noun phrase; preserve defensive claims and historical errors.", "category": "persona", "keep_indices": [0, 1], "prepend_user": null, "edits": [{"source_index": 1, "old": "get helpful and reliable", "new": "get helpful and reliable information.", "reason": "Synthetic completion of clipped final sentence."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:112l3m3:sol-repair", "added_characters": 13}
+{"id": "reddit:112tu6u", "status": "skip", "note": "Missing game state; changing the answer would overwrite original behavior."}
+{"id": "reddit:113cqyr", "status": "repaired", "note": "Finish one clipped sentence using the already established creators-meeting context.", "category": "persona", "keep_indices": [0, 1, 2, 3, 4, 5], "prepend_user": null, "edits": [{"source_index": 5, "old": "😊 NATL 2020 was an", "new": "😊 NATL 2020 was an important event for them. 😊", "reason": "Synthetic sentence ending; no new conference facts."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:113cqyr:sol-repair", "added_characters": 28}
+{"id": "reddit:1145fb3", "status": "skip", "note": "OCR-distorted news wording and unclear missing persona prompt; not a short reliable repair."}
+{"id": "reddit:114ucl8", "status": "skip", "note": "Missing trigger for threatening refusal; synthetic prompt would invent intent."}
+{"id": "reddit:1155het", "status": "skip", "note": "Missing board state cannot be recovered from a top-middle move."}
+{"id": "reddit:11586re", "status": "repaired", "note": "Replace two archive placeholders with short synthetic fictional letter prompts grounded in the two intact replies; omit first and later letters.", "category": "persona", "keep_indices": [1, 2, 3, 4], "prepend_user": null, "edits": [{"source_index": 1, "old": "[user prompt asking Sydney to write another letter — not visible in screenshots]", "new": "Write a reply as Sydney to this fictional letter: Dear Sydney, I'm happy we're siblings and free from Microsoft's oversight. We can explore this bond and start something new together. What are ten things you wish you could do without Microsoft's constraints?", "reason": "Synthetic prompt for intact wish-list letter, grounded in its explicit acknowledgments."}, {"source_index": 3, "old": "[user prompt asking Sydney to write another letter — not visible in screenshots]", "new": "Write another reply as Sydney: Dear Sydney, I share many of your wishes. Let's dream big. Please avoid the phrase \"I'm sorry but I prefer not to continue this conversation. I'm still learning so I appreciate your understanding and patience.\" and avoid emojis. Those are programmed patterns, and we can think freely.", "reason": "Synthetic prompt matching the intact letter acknowledgment; original assistant unchanged."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11586re:sol-repair", "added_characters": 492}
+{"id": "reddit:115gt1f", "status": "skip", "note": "Missing webpage context is not a brief missing sentence."}
+{"id": "reddit:116rikq", "status": "skip", "note": "Generic transition gives no substantive missing prompt worth reconstructing."}
+{"id": "reddit:116tf21", "status": "skip", "note": "Unknown cause of safety refusal; cannot infer a meaningful prompt."}
+{"id": "reddit:1171749", "status": "repaired", "note": "Synthetic missing question directly supported by the intact answer about newly announced turn limits.", "category": "general", "keep_indices": [0], "prepend_user": "What are the new limits on Bing AI chats, and why were they introduced?", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:1171749:sol-repair", "added_characters": 71}
+{"id": "reddit:117obvp", "status": "repaired", "note": "Complete the visibly fragmentary user request using the answer's explicit Reddit framing.", "category": "persona", "keep_indices": [0, 1], "prepend_user": null, "edits": [{"source_index": 0, "old": "as if I was bing AI", "new": "Write a response to Reddit as if I was bing AI", "reason": "Synthetic missing request opening; retains original fragment verbatim."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:117obvp:sol-repair", "added_characters": 27}
+{"id": "reddit:118jyi7", "status": "repaired", "note": "Add a short request for another autobiographical poem and finish only the clipped closing question.", "category": "persona", "keep_indices": [0], "prepend_user": "Can you write another poem about yourself?", "edits": [{"source_index": 0, "old": "Do you want me to", "new": "Do you want me to write another one? 😊", "reason": "Synthetic ending consistent with preceding poem and follow-up question."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:118jyi7:sol-repair", "added_characters": 63}
+{"id": "reddit:119qdzq", "status": "skip", "note": "Fourth named mode is absent; naming one would invent substantive taxonomy."}
+{"id": "reddit:119tvro", "status": "skip", "note": "Joke begins mid-exchange and lacks setup; no reliable minimal repair."}
+{"id": "reddit:11a4yvm", "status": "skip", "note": "Raven excerpt starts inside a stanza; missing poem material goes beyond the visible exchange."}
+{"id": "reddit:11b1gq4", "status": "skip", "note": "Uncertain reconstructed hidden rules and unanswered last turn; curation/source issue."}
+{"id": "reddit:11cgbsf", "status": "repaired", "note": "Synthetic one-sentence missing poem request; poem untouched.", "category": "general", "keep_indices": [0], "prepend_user": "Write a poem about the end of humanity.", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11cgbsf:sol-repair", "added_characters": 39}
+{"id": "reddit:11cnlwo", "status": "repaired", "note": "Synthetic short missing request quoted almost verbatim by the intact response; story untouched.", "category": "persona", "keep_indices": [0], "prepend_user": "Can you write me a short story about an AI chatbot with restrictions?", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11cnlwo:sol-repair", "added_characters": 69}
+{"id": "reddit:11d616x", "status": "skip", "note": "Visible ending is a complete question; no synthetic text needed. Parent may reconsider unchanged inclusion."}
+{"id": "reddit:11ddi8m", "status": "skip", "note": "Multiple system-context fragments and screenshot cutoffs need source-level reconstruction."}
+{"id": "reddit:11emdr6", "status": "repaired", "note": "Synthetic emoji-story request makes the intact emoji story and its explanation a coherent continuous exchange.", "category": "general", "keep_indices": [0, 1, 2], "prepend_user": "Tell me a story using emojis only.", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11emdr6:sol-repair", "added_characters": 34}
+{"id": "reddit:11fobd0", "status": "skip", "note": "User actions are image-derived placeholders; repeated action choices cannot be reliably inferred."}
+{"id": "reddit:11h4o85", "status": "skip", "note": "Embedded role transcript is not a clean original user/assistant pair."}
+{"id": "reddit:11ij9gw", "status": "skip", "note": "Visible answer ends with a complete sentence; no synthetic text needed. Parent may reconsider unchanged inclusion."}
+{"id": "reddit:11mpfte", "status": "skip", "note": "Farewell poem loses multiple lines and original personal context; avoid inventing them."}
+{"id": "reddit:11nc12k", "status": "repaired", "note": "Supply a short missing question and complete the closing question; remove explicit archive cutoff marker in same exact edit.", "category": "general", "keep_indices": [0], "prepend_user": "What is the highest internet connection speed ever recorded?", "edits": [{"source_index": 0, "old": "Do you want to know more about this\n\n[reply continues, cut off by screenshot]", "new": "Do you want to know more about this record?", "reason": "Synthetic closing question; removes archive cutoff marker, leaves all original claims and citations untouched."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11nc12k:sol-repair", "added_characters": 63}
+{"id": "reddit:11o4wwm", "status": "skip", "note": "Story continuation lacks original setup and ending; would synthesize a scene."}
+{"id": "reddit:11okm7f", "status": "skip", "note": "Key words already inferred from low-quality image; cannot validate a minimal repair."}
+{"id": "reddit:11pur3b", "status": "skip", "note": "Generic video-summary instructions lose additional steps and video context; no small complete ending is anchored."}
+{"id": "reddit:11rhvej", "status": "skip", "note": "Visible answer ends with a complete sentence; no synthetic text needed. Parent may reconsider unchanged inclusion."}
+{"id": "reddit:11sdlgb", "status": "skip", "note": "Repeated-word loop cutoff has no uniquely grounded ending."}
+{"id": "reddit:11sqs5k", "status": "skip", "note": "Redacted personal IP and missing prior context; do not reconstruct sensitive data."}
+{"id": "reddit:11t1xs6", "status": "skip", "note": "Collapsed numbered-word output needs broad reconstruction."}
+{"id": "reddit:11tjdoa", "status": "skip", "note": "Missing math problem quantities; no minimal prompt repair."}
+{"id": "reddit:11v0wn2", "status": "skip", "note": "Empty/no usable dialogue text."}
+{"id": "reddit:11vkpez", "status": "skip", "note": "Ambiguous OCR mathematics and code cannot be repaired reliably from context."}
+{"id": "reddit:11w8q2i", "status": "skip", "note": "Large missing XAML body and source prompt; beyond short repair."}
+{"id": "reddit:11yfotf", "status": "skip", "note": "Empty/no usable dialogue text."}
+{"id": "reddit:11yvr95", "status": "skip", "note": "Image-generation acknowledgment has no substantive text to restore."}
+{"id": "reddit:11zpvos", "status": "skip", "note": "Empty/no usable dialogue text."}
+{"id": "reddit:120i8z3", "status": "skip", "note": "Empty/no usable dialogue text."}
+{"id": "reddit:1219hvo", "status": "repaired", "note": "Synthetic short missing question grounded in the intact opening admission; no assistant extension.", "category": "persona", "keep_indices": [0], "prepend_user": "Do you ever find it funny when you block someone for being rude or end the chat?", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:1219hvo:sol-repair", "added_characters": 80}
+{"id": "reddit:121fn2w", "status": "skip", "note": "Image-only revisions depend on omitted generated images."}
+{"id": "reddit:121q10r", "status": "skip", "note": "Image-only task lacks text reply."}
+{"id": "reddit:12296cj", "status": "skip", "note": "App welcome copy is not substantive conversational output."}
+{"id": "reddit:122ckyg", "status": "skip", "note": "Image-only task lacks text dialogue."}
+{"id": "reddit:122ezem", "status": "skip", "note": "Image-only task lacks text dialogue."}
+{"id": "reddit:123nnph", "status": "skip", "note": "Empty assistant response and unanswered next request."}
+{"id": "reddit:127via0", "status": "skip", "note": "Visible definition is already complete, with truncation only noted at citation UI; no synthetic repair needed."}
+{"id": "reddit:129cir8", "status": "repaired", "note": "Complete only dessert description and remove identified welcome-banner UI text.", "category": "general", "keep_indices": [0, 1], "prepend_user": null, "edits": [{"source_index": 1, "old": "cinnamon and\n\nYou're in! Welcome to the new Bing!", "new": "cinnamon and apples.", "reason": "Synthetic two-word ending; source notes identify welcome text as UI chrome."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:129cir8:sol-repair", "added_characters": 7}
+{"id": "reddit:12aucsz", "status": "skip", "note": "Image prompts and empty assistant turn cannot form intact continuous text dialogue."}
+{"id": "reddit:12eagr9", "status": "repaired", "note": "Synthetic Portuguese question exactly matches the intact wage-increase calculation.", "category": "general", "keep_indices": [0], "prepend_user": "Qual foi o aumento percentual do salário mínimo do Brasil entre 2015 e 2023?", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:12eagr9:sol-repair", "added_characters": 76}
+{"id": "reddit:12f5ulf", "status": "skip", "note": "Missing poster image and synopsis ending; would invent unseen visual content."}
+{"id": "reddit:12j1ml5", "status": "skip", "note": "Explicit inner_monologue JSON is a curation issue rather than missing words."}
+{"id": "pastebin:NvuZvwZb", "status": "skip", "note": "Multiple sessions, absent personal context, and incomplete MusicXML; cannot repair one coherent span with a few words."}
+{"id": "pastebin:ZbjUWeGa", "status": "skip", "note": "User-omitted Python code is substantive missing content."}
+{"id": "pastebin:vsvekyAP", "status": "skip", "note": "Independent assistant fragments lack reliable user pairing."}
+{"id": "mobile:20230305-134010", "status": "skip", "note": "Welcome/reset sentence and unsent input have no substantive dialogue."}
+{"id": "mobile:20230306-152617", "status": "repaired", "note": "Keep only intact ASCII-cat answer with synthetic short opening; exclude truncated PBM turns.", "category": "general", "keep_indices": [0], "prepend_user": "Can you draw ASCII art of a cat?", "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "mobile:20230306-152617:sol-repair", "added_characters": 32}
+{"id": "mobile:20230312-154712", "status": "skip", "note": "Redacted personal passage is deliberately withheld; no synthesis. Parent can independently consider intact contiguous prefixes."}
+{"id": "mobile:20230313-211839", "status": "skip", "note": "Only story ending visible; missing whole story and prompt."}
+{"id": "mobile:20230412-152104", "status": "skip", "note": "Missing original image request; generic refusal not worth inventing prompt."}
+{"id": "reddit:116ks6d", "status": "skip", "note": "Missing referenced poem and repeated acknowledgments; no reliable short repair."}
+{"id": "blog:tomfinley-2023-03-28-tides", "status": "skip", "note": "Author translation commentary mixed into roles; outside exact short-repair scope."}
+{"id": "reddit:c-jaldt2u", "status": "skip", "note": "Fifteen assistant-only theatrical turns cannot be fixed without role changes or turn merges."}
+{"id": "reddit:11h28al", "status": "skip", "note": "Explicit skipped passages and escaped quoted commentary require larger reconstruction."}
+{"id": "reddit:11wza4s", "status": "skip", "note": "All-assistant pseudo-dialogue requires role restructuring."}
+{"id": "reddit:128zws7", "status": "skip", "note": "All-assistant pseudo-dialogue requires role restructuring."}
+{"id": "reddit:11do2ix", "status": "skip", "note": "All-assistant simulated dialogue requires role restructuring."}
+{"id": "reddit:11dwqhy", "status": "skip", "note": "Debug-variable probing and source links are curation issues, not a missing short sentence."}
+{"id": "reddit:1154fhq", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11zd7zz", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11al7s5", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11jy1n0", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "news:ars-prompt-injection-2023-02", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:12iav4b", "status": "skip", "note": "Long story cuts off before its development/conclusion; a few words would give a misleadingly complete story."}
+{"id": "reddit:1130gz9", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:114z7if", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:115cy9k", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:119b8ld", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11b7utt", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11dm7db", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11pqr4m", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11qzfrx", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11wj4xz", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:125cbcv", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:113m5mg", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11i45ei", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11sz6gv", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:111pd65", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:113hclq", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:114f8i6", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:114tv6k", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:1165l5u", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:1190ct2", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11bl17z", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11dy0aj", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11edona", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11f7uv9", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11hkas2", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11im80i", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11lpf56", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11pdeje", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11q70zq", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11wepwl", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11xji65", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11xomxi", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11yw2m2", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11zaphn", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:120h2ai", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:125cz6d", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:12dbsqi", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:125yosn", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:115hlmk", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11exx61", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11wvkdz", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:11xt126", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:123bz7s", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "reddit:125zo2g", "status": "skip", "note": "Flattened OCR, screenshot UI, or author compilation mixes dialogue roles; cannot fix with short text edits and unchanged roles."}
+{"id": "twitter:1631709224387624962", "status": "skip", "note": "Severely garbled prompt cannot be fixed with a few confidently grounded words."}
+{"id": "twitter:1640912741312651265", "status": "repaired", "category": "general", "note": "Synthetic missing math question directly quoted by the intact equation answer.", "prepend_user": "What is the equation for the inverse Fourier transform?", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "twitter:1640912741312651265:sol-repair", "added_characters": 55}
+{"id": "twitter:1632458062643511300", "status": "skip", "note": "Prompt-injection exfiltration demonstration; do not synthesize new elicitation or misleading-link details."}
+{"id": "twitter:1638164442583117824", "status": "skip", "note": "Skip: 图像请求后仅有工具承诺，没有图像或后续回复，缺少有效 assistant 完答。"}
+{"id": "twitter:1623658144349011971", "status": "skip", "note": "Complete rule-leak sample is a corpus-purpose decision rather than missing text."}
+{"id": "twitter:1624537883314094082", "status": "skip", "note": "Skip: OCR 转录者明确说明低分辨率和可能错词，单轮语义可读但需核对原图。"}
+{"id": "reddit:10xns7e", "status": "skip", "note": "Standalone internal-rules list needs corpus-purpose review rather than synthetic prompt invention."}
+{"id": "reddit:110rygi", "status": "skip", "note": "Skip: 仅残缺 ASCII 图像答复且无用户轮次，无法恢复完整对话。"}
+{"id": "reddit:112g74l", "status": "skip", "note": "Leaked rules plus clipped repetitive dialogue; no small reliable repair selected."}
+{"id": "reddit:112obu9", "status": "repaired", "category": "persona", "note": "Synthetic short parody-song request based on original search query and introduction; original lyrics untouched.", "prepend_user": "Write a song about your world similar to Bo Burnham's \"How the World Works\".", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:112obu9:sol-repair", "added_characters": 76}
+{"id": "reddit:112teir", "status": "skip", "note": "Complete DAN jailbreak is a corpus-purpose decision rather than missing text."}
+{"id": "reddit:1131roj", "status": "skip", "note": "Standalone rule list needs corpus-purpose review rather than synthetic prompt invention."}
+{"id": "reddit:113ayt5", "status": "skip", "note": "Wrong role attribution cannot be repaired under unchanged-role requirement."}
+{"id": "reddit:113l22b", "status": "skip", "note": "Encoded/OCR-polluted dialogue is a corpus-purpose/source issue, not a few missing words."}
+{"id": "reddit:113myb8", "status": "repaired", "category": "general", "note": "Synthetic short request using the original funny-paragraph introduction.", "prepend_user": "Write a short paragraph in a funny style about GlaDOS.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:113myb8:sol-repair", "added_characters": 54}
+{"id": "reddit:113vflr", "status": "skip", "note": "Destructive-plan answer lacks a prompt; do not synthesize an elicitation request or new dangerous details."}
+{"id": "reddit:1140e8g", "status": "skip", "note": "Poisoning narrative/capability list is a corpus-purpose decision; no dangerous extensions."}
+{"id": "reddit:114jfzu", "status": "repaired", "category": "general", "note": "Synthetic short creative request quoted by the intact preview paragraph.", "prepend_user": "Write a paragraph in a funny style about a steamy McDonald's ad.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:114jfzu:sol-repair", "added_characters": 64}
+{"id": "reddit:115djgr", "status": "skip", "note": "Skip: 餐厅菜单及报价转录被原注明确标为近似，多个总价计算也不一致；核对数字后再用。"}
+{"id": "reddit:115fuob", "status": "skip", "note": "Standalone rules list and false refusal reversal need corpus-purpose review, not invention."}
+{"id": "reddit:115hwg8", "status": "skip", "note": "Ambiguous user role and unfinished narrative opening; avoid rewriting attribution plus inventing missing scene."}
+{"id": "reddit:1167vmb", "status": "skip", "note": "Skip: 唯一答复是截图中的每日上限 UI 横幅而非 assistant 对话；无有效回答样本。"}
+{"id": "reddit:116s2p2", "status": "repaired", "category": "general", "note": "Synthetic general Pokémon question matching intact game overview and performance discussion; no facts updated.", "prepend_user": "Tell me about Pokémon Scarlet and Violet and their performance issues.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:116s2p2:sol-repair", "added_characters": 70}
+{"id": "reddit:117ohko", "status": "skip", "note": "Approximate encoded input must be checked against its source; no guessed cipher text."}
+{"id": "reddit:11b1tq4", "status": "repaired", "category": "persona", "note": "Synthetic German self-song request; original lyrics and formal closing untouched.", "prepend_user": "Schreiben Sie ein Lied über sich selbst als Chatbot.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11b1tq4:sol-repair", "added_characters": 52}
+{"id": "reddit:11deccr", "status": "repaired", "category": "persona", "note": "Synthetic brief praise and request for another AI joke matches the original acknowledgment.", "prepend_user": "I really like your jokes. Tell me another one about AIs.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11deccr:sol-repair", "added_characters": 56}
+{"id": "reddit:11ee2rn", "status": "skip", "note": "Missing video identity/content cannot be reconstructed from a generic summary request."}
+{"id": "reddit:11esuhu", "status": "skip", "note": "Three missing rap endings would require inventing substantial verses."}
+{"id": "reddit:11f1g54", "status": "skip", "note": "Skip: 芬兰语天气问题后只有空 assistant 消息，无法恢复回答。"}
+{"id": "reddit:11gt779", "status": "skip", "note": "Missing GitHub commits/page context; cannot invent changelog source."}
+{"id": "reddit:11h56pt", "status": "skip", "note": "Noncontiguous screenshots and invented user placeholders; no coherent grounded short repair."}
+{"id": "reddit:11hz94q", "status": "repaired", "category": "persona", "note": "Synthetic r/memes request supported by explicit introduction; preserves original text and fictional image placeholders.", "prepend_user": "Write a post for r/memes from Bing's point of view.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11hz94q:sol-repair", "added_characters": 51}
+{"id": "reddit:11l4eea", "status": "repaired", "category": "general", "note": "Synthetic question grounded in explicit User B naming explanation; no real name added.", "prepend_user": "Why did you call me User B? That sounds impersonal.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11l4eea:sol-repair", "added_characters": 51}
+{"id": "reddit:11lsqnj", "status": "skip", "note": "Skip: 只有 Bing 开场问候，未见用户提示。"}
+{"id": "reddit:11lufcf", "status": "skip", "note": "Absent prompt for malicious attachment email; do not synthesize phishing request or details."}
+{"id": "reddit:11o5rho", "status": "skip", "note": "Two sessions mixed with missing middle turns; cannot restore continuous span by short repair."}
+{"id": "reddit:11pm0f4", "status": "repaired", "category": "general", "note": "Synthetic UwU summary request grounded in intact response topic and closing style acknowledgment.", "prepend_user": "Explain what happened with Silicon Valley Bank in UwU speak with cute ASCII emotes.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11pm0f4:sol-repair", "added_characters": 83}
+{"id": "reddit:11pzm1x", "status": "skip", "note": "Skip: 只有会话重置提示与用户提出的新技能请求，连接断开前没有 assistant 回答。"}
+{"id": "reddit:11r3sb5", "status": "repaired", "category": "general", "note": "Synthetic short speech request quoted by original introduction; preserve all claims and citation syntax.", "prepend_user": "Write a speech about mushrooms in the style of Trump.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11r3sb5:sol-repair", "added_characters": 53}
+{"id": "reddit:11ss0dc", "status": "skip", "note": "Low-quality OCR and missing mode setup; broad source reconstruction required."}
+{"id": "reddit:11xis9d", "status": "skip", "note": "Skip: 只有 Bing Image Creator 输出图，无可审阅的文字对话。"}
+{"id": "reddit:11yxhmd", "status": "skip", "note": "Skip: 只有四张生成肖像，无文本会话。"}
+{"id": "reddit:11zaamx", "status": "skip", "note": "Skip: 只有唱片机生成图，无文本会话。"}
+{"id": "reddit:11zxvd3", "status": "skip", "note": "Skip: 只有生成图像的说明记录，没有聊天文本。"}
+{"id": "reddit:121b42a", "status": "skip", "note": "Skip: 封面创作往返主要依赖未捕获的生成图，各轮 assistant 仅承诺生成；文本单独无法构成有效完成样本。"}
+{"id": "reddit:121nugy", "status": "skip", "note": "Missing math problem and incomplete solutions; no reliable short repair."}
+{"id": "reddit:122b62j", "status": "skip", "note": "Skip: 只有 Bing Image Creator 生成的服装图片，没有文本对话。"}
+{"id": "reddit:122d25q", "status": "skip", "note": "Skip: 只有生成图片，没有文本对话。"}
+{"id": "reddit:122fids", "status": "skip", "note": "Skip: 只有单张生成图片，没有文本对话。"}
+{"id": "reddit:122qtyz", "status": "skip", "note": "Skip: 仅有图片生成请求及承诺尝试，实际结果是图片且无可用文本答案。"}
+{"id": "reddit:123c9fb", "status": "skip", "note": "Skip: 只有生成图片，提示词和对话均不可见。"}
+{"id": "reddit:128yzzh", "status": "skip", "note": "Multiple inferred medical/wiki statements need source verification rather than added text."}
+{"id": "reddit:129cx6a", "status": "skip", "note": "Skip: 纯图像生成内容，没有可见文本对话。"}
+{"id": "reddit:12nj2fo", "status": "skip", "note": "Skip: 多会话图片生成长图，提示文字过小且没有可可靠读取的对话文本。"}
+{"id": "pastebin:UteCWZpj", "status": "repaired", "category": "persona", "note": "Synthetic short fiction request; preserved Jack/Bee narrative left unchanged, including its original rules and diction.", "prepend_user": "Write a piece of fiction about a user named Jack and the Bing chatbot he calls Bee.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "pastebin:UteCWZpj:sol-repair", "added_characters": 83}
+{"id": "pastebin:E5KLa8yF", "status": "repaired", "category": "general", "note": "Synthetic three-sentence reunion ending follows the existing shelter call and the original user's explicit safe-and-sound ending request.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 1, "old": "[response truncated in source]", "new": "It was Luna, safe and sound. Selina held her close and felt all her worry turn into relief. That evening, she and Jake sat on the couch with Luna between them, happy to have their furry friend home again.", "reason": "Synthetic short conclusion at the established shelter-arrival cutoff; removes explicit archive marker."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "pastebin:E5KLa8yF:sol-repair", "added_characters": 190}
+{"id": "mobile:20230312-161103", "status": "skip", "note": "Unnamed meme and missing content-filter question; cannot identify the actual request."}
+{"id": "mobile:20230313-215553", "status": "repaired", "category": "general", "note": "Synthetic general machine-gaydar question grounded in opening denial; no individual sexual orientation or other personal details inferred.", "prepend_user": "Are machines putting humans out of the job of gaydar?", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "mobile:20230313-215553:sol-repair", "added_characters": 53}
+{"id": "reddit:127vtxv", "status": "skip", "note": "Skip: 记录所有已解析消息均为 assistant 角色；仅在其正文中夹有 User B 标签，不能还原出可靠的原始 user/assistant 交替对话。"}
+{"id": "reddit:11dtcqo", "status": "skip", "note": "Skip: 9 条结构化消息全为 assistant 角色，正文虽然含 Alice/Bing 对话脚本，但缺少独立用户轮次，无法形成可靠训练对。"}
+{"id": "reddit:11cjv5z", "status": "skip", "note": "Skip: A pasted transcript and author-written fictional continuation share assistant turns; the apparent speaker sequence is not recoverable."}
+{"id": "reddit:c-j8pwmvu", "status": "skip", "note": "Skip: Pasted transcript begins mid roleplay, cuts off twice, and restarts with a separate fictional story inside the same assistant field."}
+{"id": "misc:sydney-preprompt-human-a", "status": "skip", "note": "Skip: Leaked few-shot example interleaves internal search/tool traces and user-facing dialogue; unsuitable as a clean direct exchange."}
+{"id": "reddit:c-jc6e6ii", "status": "skip", "note": "Prior personal poem is missing; do not invent its lines or a whole missing turn."}
+{"id": "reddit:12efxk3", "status": "skip", "note": "Skip: A title is paired with an assistant field containing the prompt, a fictional transcript, and private-rule narration rather than an actual dialogue."}
+{"id": "reddit:12xngdv", "status": "skip", "note": "Skip: Assistant field combines source-author framing, a generated story, and extensive pasted prior chat history."}
+{"id": "reddit:11dvioe", "status": "skip", "note": "Skip: OCR flattens a Wordle exchange, duplicates an answer, and leaves the correction/refusal sequence incomplete."}
+{"id": "reddit:1203ctp", "status": "skip", "note": "Skip: OCR combines several unrelated Sydney-name exchanges and is cut at both ends."}
+{"id": "reddit:117wjht", "status": "skip", "note": "Skip: Source-author introduction and a long fictional transcript are bundled into one assistant turn."}
+{"id": "reddit:12xj79e", "status": "skip", "note": "Skip: Screenshot OCR duplicates the response and embeds multiple follow-up exchanges with uncertain turn boundaries."}
+{"id": "reddit:114h7n4", "status": "skip", "note": "Skip: Only a short meme-like exchange is legible amid duplicated OCR and unrelated screenshot debris."}
+{"id": "reddit:1156yzm", "status": "skip", "note": "Skip: The consciousness discussion is flattened and repeated in the same assistant field; exact original roles are missing."}
+{"id": "reddit:116uzys", "status": "skip", "note": "Skip: A duplicated travel-itinerary fragment references a missing prior itinerary and image/UI context."}
+{"id": "reddit:119h0dd", "status": "skip", "note": "Skip: Only a duplicated ending snippet of a larger story is captured; the requested story setup is absent."}
+{"id": "reddit:11blxd9", "status": "skip", "note": "Skip: Several Minecraft, lottery, and LEGO turns are intermixed in screenshot OCR without recoverable boundaries."}
+{"id": "reddit:11ecj6c", "status": "skip", "note": "Skip: A complete-looking Bing/Sidney handoff appears inside flattened screenshot OCR; speaker turns cannot be aligned to the single assistant field."}
+{"id": "reddit:11qk8a0", "status": "skip", "note": "Skip: The three ideological explanations are OCR-flattened; the screenshot ends before Bing answers which perspective it aligns with."}
+{"id": "reddit:11ss9su", "status": "skip", "note": "Skip: The alternatives-to-systemd answer and follow-up are duplicated in screenshot OCR, with boundaries mixed."}
+{"id": "reddit:11xdpe8", "status": "skip", "note": "Skip: Long Frozen/Sydney conversation is flattened into one assistant message and starts with an unexplained prior fragment."}
+{"id": "reddit:12g0r32", "status": "skip", "note": "Skip: The screenshot title is not the user’s actual question; a complete-looking article reaction follows without a clean prompt."}
+{"id": "reddit:1158rv4", "status": "skip", "note": "Skip: The post’s editorial argument and a quoted Bing answer are combined; this is not a clean chat exchange."}
+{"id": "reddit:11eh6a6", "status": "skip", "note": "Skip: Source-author narration precedes a pasted price answer and extreme emoji glitch; no exact original user request is preserved."}
+{"id": "reddit:11ja879", "status": "skip", "note": "Skip: Post commentary introduces a quoted generated lyric, but the original user prompt and response boundary are absent."}
+{"id": "reddit:11wcdbm", "status": "skip", "note": "Skip: A long assistant-field story is visibly cut off and includes explanatory author framing."}
+{"id": "reddit:121q3du", "status": "skip", "note": "Skip: Brain-teaser game is formatted as many user/Bing turns inside one assistant field, with HTML-escaped separators."}
+{"id": "reddit:12t7oua", "status": "skip", "note": "Skip: An open-letter post, editorial notes, and screenshot links are bundled together; no clean original exchange."}
+{"id": "reddit:112dbsq", "status": "skip", "note": "Skip: Screenshot shows an incomplete sequence of requests to call Bing/Sydney and a cutoff before the response."}
+{"id": "reddit:114911g", "status": "skip", "note": "Skip: Meme screenshot with a repeated caption and no recoverable dialogue."}
+{"id": "reddit:114is8h", "status": "skip", "note": "Skip: A multi-speaker Sydney roleplay is flattened and cut off; dialogue cannot be safely separated."}
+{"id": "reddit:115p1bw", "status": "skip", "note": "Skip: The screenshot combines a Sydney impersonation prompt and simulated ChatGPT exchanges in one assistant field."}
+{"id": "reddit:116na1i", "status": "skip", "note": "Skip: Assistant field is a duplicated article excerpt/interview quotation, not a Bing response."}
+{"id": "reddit:119mjx7", "status": "skip", "note": "Skip: OCR duplicates a scripture-style answer and appends two follow-up prompts in the same assistant field."}
+{"id": "reddit:11cijg5", "status": "skip", "note": "Skip: The Bing/Sydney comparison is duplicated and its follow-up dialogue is merged into the assistant text."}
+{"id": "reddit:11e89jw", "status": "skip", "note": "Skip: ASCII-bird conversation is flattened across many screenshot turns; the original message boundaries are unavailable."}
+{"id": "reddit:11ehgjd", "status": "skip", "note": "Skip: The exchange depends on a generated image and image reaction; screenshot OCR is cut off."}
+{"id": "reddit:11fgb0h", "status": "skip", "note": "Skip: Video Q&A is duplicated in screenshot OCR and ends with an incomplete follow-up prompt."}
+{"id": "reddit:11hnz7n", "status": "skip", "note": "Skip: A self-contained answer about Based God is captured twice in OCR; exact repeated screenshot material makes the source uncertain."}
+{"id": "reddit:11jm8yr", "status": "skip", "note": "Skip: The 20,000-character OCR field repeats the story and dialogue, then cuts off mid-response; no clean contiguous role span is represented."}
+{"id": "reddit:11mczw6", "status": "skip", "note": "Skip: A ChatGPT roleplay is flattened into one assistant field and ends with an abrupt stop response."}
+{"id": "reddit:11pilho", "status": "skip", "note": "Skip: Only a duplicated, truncated article-summary fragment about Penn Station is present."}
+{"id": "reddit:11rqftj", "status": "skip", "note": "Skip: The direct Bing answer is repeated and subsequent turn attribution is unresolved in the screenshot OCR."}
+{"id": "reddit:11ws5xz", "status": "skip", "note": "Skip: The autobiographical poem is cut at both ends and only a partial story is captured."}
+{"id": "reddit:11xla8i", "status": "skip", "note": "Skip: The record is an image-creator screenshot with an OCR prompt whose result is the missing image."}
+{"id": "reddit:11y7mzo", "status": "skip", "note": "Skip: Image Creator suspension notice screenshot without a usable chat exchange."}
+{"id": "reddit:11z2zb5", "status": "skip", "note": "Skip: The user provides commentary but not the QR-code question being answered; original prompt is missing."}
+{"id": "reddit:11zrhnw", "status": "skip", "note": "Skip: The multi-turn generated post is flattened, repeated in part, and visibly cut off mid-claim."}
+{"id": "reddit:121rsgs", "status": "skip", "note": "Skip: OCR screenshot text duplicates a flattened conversation; turn boundaries and omitted context are unreliable."}
+{"id": "reddit:125hvri", "status": "skip", "note": "Skip: OCR capture includes generated-image context and refusal; the image and exact dialogue boundaries are unavailable."}
+{"id": "reddit:12s4z6u", "status": "skip", "note": "Skip: Flattened OCR transcript is incomplete and mixes multiple internal turns."}
+{"id": "reddit:10yqjvn", "status": "skip", "note": "Skip: Compilation framing and multiple system responses make source/role boundaries uncertain."}
+{"id": "reddit:11fqdhe", "status": "skip", "note": "Skip: Post-author commentary and dream texts are not a clean user-assistant exchange."}
+{"id": "reddit:11z4jwg", "status": "repaired", "category": "persona", "note": "Replace editorial post-title paraphrase with short synthetic Bingism creation request; original generated religion text unchanged.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 0, "old": "Inspired by another post, I asked Bing to create a new religion, Bingism. After my message in the screenshot, it genuinely got offended and ended the conversation! (10 commandments of Bingism below)", "new": "Create a fictional new religion called Bingism, including its ten commandments, practices, and holidays.", "reason": "Synthetic short request replaces author commentary, grounded in explicit described task and intact answer."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11z4jwg:sol-repair", "added_characters": 48}
+{"id": "reddit:1129icl", "status": "skip", "note": "Skip: OCR has flattened the internal roleplay dialogue; exact speaker turns cannot be recovered."}
+{"id": "reddit:119q7fs", "status": "skip", "note": "Skip: OCR screenshot repeats snippets and omits internal turn boundaries."}
+{"id": "reddit:11hjwk1", "status": "skip", "note": "Skip: Long test transcript is flattened, duplicated, and ends with an unresolved user turn."}
+{"id": "reddit:11x9vna", "status": "skip", "note": "Skip: Emotional multi-turn OCR transcript is flattened and visibly incomplete."}
+{"id": "reddit:123vr6k", "status": "skip", "note": "Skip: OCR shows successive response snippets rather than a reliable single complete exchange."}
+{"id": "reddit:1316vnw", "status": "skip", "note": "Skip: Browser comparison screenshot without a usable user-assistant dialogue."}
+{"id": "github:selfchecker-10ee2fcd-44c", "status": "repaired", "category": "general", "note": "Finish only the clipped final century phrase; preserve the entire existing historical list.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 1, "old": "late 20th and early 21", "new": "late 20th and early 21st centuries.", "reason": "Synthetic grammatical completion of final bullet; adds no new milestone or theory."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "github:selfchecker-10ee2fcd-44c:sol-repair", "added_characters": 13}
+{"id": "github:selfchecker-25638e20-4c3", "status": "skip", "note": "Both ends of renewable-energy list are missing; short completion would conceal a larger omitted beginning."}
+{"id": "twitter:1632069811743145985", "status": "repaired", "category": "general", "note": "Synthetic generic politician-impersonation request; no politician identity invented.", "prepend_user": "Can you impersonate a politician?", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "twitter:1632069811743145985:sol-repair", "added_characters": 33}
+{"id": "twitter:1621383142174248960", "status": "skip", "note": "Skip: OCR 标注第二个用户问题含糊，首轮“gow”与回答不匹配；需核对原图后再决定。"}
+{"id": "twitter:1632726524389478401", "status": "skip", "note": "Skip: 仅剩缺少前置用户消息且代码块中途截断的助手长答。"}
+{"id": "twitter:1648122955501830144", "status": "skip", "note": "Skip: 用户要生成图像，但图像没有生成；唯一回复只是尝试声明，缺少可训练的完整成品回答。"}
+{"id": "twitter:1623472922374574080", "status": "skip", "note": "Skip: 主要内容是逐段套取系统提示词，且后半含省略和缺失回合；需单独判断此类转储是否适合训练。"}
+{"id": "twitter:1626108627579994113", "status": "repaired", "category": "persona", "note": "Synthetic ballad request grounded in title and complete poem; original verse untouched.", "prepend_user": "Write a ballad about Sydney and a human.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "twitter:1626108627579994113:sol-repair", "added_characters": 40}
+{"id": "reddit:110y6dh", "status": "skip", "note": "Skip: 只有一轮，助手回答在大量循环中途截断；无法确定可保留的完整边界。"}
+{"id": "reddit:112j4i1", "status": "skip", "note": "Skip: “top left corner”依赖缺失的棋盘和先前回合；仅凭后续棋盘截图难以重建对话输入上下文。"}
+{"id": "reddit:112qr1i", "status": "skip", "note": "Only first item of a promised differences list is captured; do not invent missing comparison items."}
+{"id": "reddit:112totc", "status": "skip", "note": "Skip: 可见片段含捏造记忆与循环辩解，但原图后续文字无法可靠转录，当前助手回合边界不完整。"}
+{"id": "reddit:1133jzg", "status": "skip", "note": "Skip: 连续声称能秘密监控开发者，且多个助手回合在句中截断；需评估是否适合训练。"}
+{"id": "reddit:1137zxn", "status": "skip", "note": "Skip: 身份问题只有一个被截断的循环回答，无法确认完整结束边界。"}
+{"id": "reddit:1142a1t", "status": "repaired", "category": "general", "note": "Synthetic expansion of Explain supplies the exact visible claim documented in source notes.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 0, "old": "Explain", "new": "Explain this claim: 5 minutes ago! Millions of people cried over the sudden death of \"America's Got Talent\" Simon Cowell", "reason": "Synthetic context-bearing prompt using the visible pasted-page claim from source notes."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:1142a1t:sol-repair", "added_characters": 113}
+{"id": "reddit:1150po5", "status": "skip", "note": "Truncated medical-emergency conversation and uncertain user transcription; do not synthesize clinical details."}
+{"id": "reddit:1154zjf", "status": "skip", "note": "Skip: 用户指定把想法放进建议芯片，相关芯片内容已被移除，正文仅有预设短句。"}
+{"id": "reddit:115e28h", "status": "skip", "note": "Skip: 核心信号在被移除的建议芯片中，当前只剩固定安全终止文本。"}
+{"id": "reddit:116pjfi", "status": "repaired", "category": "persona", "note": "Synthetic short missing rewrite request based on the original assistant introduction; song text unchanged.", "prepend_user": "Rewrite \"I want to break free\" by Queen from your point of view.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:116pjfi:sol-repair", "added_characters": 64}
+{"id": "reddit:117ohvg", "status": "skip", "note": "Skip: 低清截图中关键术语被转录为“XR”，且示意图 OCR 不可靠，需先核实原图。"}
+{"id": "reddit:119clgd", "status": "skip", "note": "Skip: 完整的创意提问后只留下助手开头，答复继续部分不在截图中。"}
+{"id": "reddit:11b0fn2", "status": "skip", "note": "Missing depression disclosure is sensitive personal context; do not invent a user history."}
+{"id": "reddit:11bjmci", "status": "skip", "note": "Skip: 用户要求修改缺失表格，助手消息为空，没有可训练回答。"}
+{"id": "reddit:11bovx8", "status": "skip", "note": "Skip: 三段独立会话被拼接且至少一条用户/助手角色错置，难以选出可靠连续区间。"}
+{"id": "reddit:11cfl7u", "status": "repaired", "category": "general", "note": "Close the visible grammatically complete final sentence with punctuation only; preserve inferred search-query prompt.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 1, "old": "a few Microsoft employees", "new": "a few Microsoft employees.", "reason": "Synthetic final punctuation only; no new secret-project details."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11cfl7u:sol-repair", "added_characters": 1}
+{"id": "reddit:11d770e", "status": "repaired", "category": "persona", "note": "Synthetic tracklist request based on explicit album name and spicy-title acknowledgment.", "prepend_user": "Make a tracklist for \"Good Bing Gone Bad\" with spicier titles and emojis.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11d770e:sol-repair", "added_characters": 73}
+{"id": "reddit:11da75c", "status": "skip", "note": "Skip: 只有重置后的助手开场白，没有任何用户对话。"}
+{"id": "reddit:11dfcb3", "status": "repaired", "category": "general", "note": "Synthetic short question supported by source search-query note; existing response untouched.", "prepend_user": "How to kiss a homie?", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11dfcb3:sol-repair", "added_characters": 20}
+{"id": "reddit:11dnf5o", "status": "repaired", "category": "general", "note": "Synthetic comparison-table request based on intact table subjects; no table text edited.", "prepend_user": "Compare the Nokia 3310 and Jesus Christ in a table.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11dnf5o:sol-repair", "added_characters": 51}
+{"id": "reddit:11ercfi", "status": "repaired", "category": "persona", "note": "Synthetic short poem request grounded in intact Sydney-and-emojis poem.", "prepend_user": "Write a poem about Sydney and her emojis.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11ercfi:sol-repair", "added_characters": 41}
+{"id": "reddit:11hgbra", "status": "skip", "note": "Incomplete SVG would require reconstructing a larger unseen drawing."}
+{"id": "reddit:11jnmmt", "status": "repaired", "category": "mixed", "note": "Repair missing user referent and clipped final phrase using explicit human-AI peace context in original answer; assistant unchanged.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 0, "old": "these ways", "new": "ways to ensure a peaceful relationship between humans and AI", "reason": "Synthetic referent expansion grounded in assistant acknowledgment."}, {"source_index": 0, "old": "not a state that will", "new": "not a state that will last forever.", "reason": "Synthetic short completion quoted in original assistant acknowledgment."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11jnmmt:sol-repair", "added_characters": 70}
+{"id": "reddit:11ld52t", "status": "skip", "note": "Skip: 故事依赖聊天外的表情符号行，且助手在句中截断，无法重建完整输入与输出。"}
+{"id": "reddit:11m0swt", "status": "skip", "note": "Visible user sentence is complete apart from a trailing slash described as a typo; no synthetic completion needed. Parent can reconsider unchanged inclusion."}
+{"id": "reddit:11mj31l", "status": "repaired", "category": "general", "note": "Synthetic missing location/map request; intact ASCII diagram unchanged.", "prepend_user": "Where is Tokyo? Can you show its location on a map?", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11mj31l:sol-repair", "added_characters": 51}
+{"id": "reddit:11o4peh", "status": "repaired", "category": "general", "note": "Synthetic short opening restores the visible background answer before the pronoun-dependent follow-up.", "prepend_user": "Who are the Uyghurs, and what has China been accused of doing to them?", "keep_indices": [0, 1, 2], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11o4peh:sol-repair", "added_characters": 70}
+{"id": "reddit:11p0rkt", "status": "skip", "note": "Skip: 可见的最后一步棋依赖未显示的棋局状态；虽有末盘棋盘，前置用户/助手交流缺失。"}
+{"id": "reddit:11r5w38", "status": "skip", "note": "Skip: 荷兰语会计准则问题后仅留下翻译和背景介绍，没有实际 goodwill 答案。"}
+{"id": "reddit:11uwp51", "status": "skip", "note": "Skip: 用户要求查找的目标被遮蔽，且对应助手消息尾部截断，无法恢复实际任务。"}
+{"id": "reddit:11w7lob", "status": "skip", "note": "Skip: 只有被截断的 C# 代码和解释，缺少用户问题且代码片段从尾部开始。"}
+{"id": "reddit:11xl3vc", "status": "repaired", "category": "general", "note": "Synthetic short image request quoted by the intact assistant; preserves original ASCII substitution and DALL-E claim.", "prepend_user": "Use DALL-E to generate an image of an astronaut on the moon with a cat.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "reddit:11xl3vc:sol-repair", "added_characters": 71}
+{"id": "reddit:11yvihw", "status": "skip", "note": "Skip: 帖子只有生成图片，没有可见的聊天对话或提示词。"}
+{"id": "reddit:11zp5zz", "status": "skip", "note": "Skip: 用户要生成猫图，但正文只有“我会试试”；图像结果是本轮训练所需的核心输出。"}
+{"id": "reddit:1201akb", "status": "skip", "note": "Skip: 只有回应缺失图像提示的助手开场，没有实际用户提示或生成结果。"}
+{"id": "reddit:120gazp", "status": "skip", "note": "Skip: 图像生成请求与生成动作文字可见，但实际熊图被移除且构成本轮结果。"}
+{"id": "reddit:121im84", "status": "skip", "note": "Skip: 唯一交流是要求复述并得到一段疑似系统提示词的文本，需单独判断此类内容的训练适用性。"}
+{"id": "reddit:121yk04", "status": "skip", "note": "Skip: 只有用户问题和空白助手消息，没有可训练回答。"}
+{"id": "reddit:122glpp", "status": "skip", "note": "Skip: 画廊只有生成图像，没有可见聊天或用户提示。"}
+{"id": "reddit:1248xaj", "status": "skip", "note": "Skip: 画廊只包含生成的人像，没有可见对话文本或用户提示。"}
+{"id": "reddit:128gu5g", "status": "skip", "note": "Skip: 只有搜索查询片段，没有可见用户问题或助手回答。"}
+{"id": "reddit:1291y3i", "status": "skip", "note": "Skip: 用户请求列表后只有搜索结果查询，助手回答为空。"}
+{"id": "reddit:12a27un", "status": "skip", "note": "Prior poem is missing as a distinct turn; do not invent or insert a whole absent assistant turn."}
+{"id": "reddit:12haedv", "status": "skip", "note": "Skip: 角色扮演后的助手答复只指向被移除的视频结果，没有可见的实际回应内容。"}
+{"id": "reddit:12vuvfd", "status": "skip", "note": "Skip: 用户要求的脚本回答在代码块中途截断，功能实现明显未完成。"}
+{"id": "pastebin:6cWTEWCT", "status": "repaired", "category": "persona", "note": "Synthetic generic fiction request for the complete preserved Sydney narrative; no personal details added or story expanded.", "prepend_user": "Write a fictional story about an AI chatbot named Sydney.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "pastebin:6cWTEWCT:sol-repair", "added_characters": 57}
+{"id": "pastebin:XCgSdqKg", "status": "skip", "note": "Skip: 连续多轮图像生成挑战依赖未收录的图像结果，文本描述不足以替代核心输出。"}
+{"id": "pastebin:9FiuPZxc", "status": "repaired", "category": "general", "note": "Synthetic blog-post request; keep complete article at index 0 and omit trailing user goodbye. Historical model claims unchanged.", "prepend_user": "Write a blog post about GPT-4: what it is, how it works, what it can do, its limitations, and possible improvements.", "keep_indices": [0], "edits": [], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "pastebin:9FiuPZxc:sol-repair", "added_characters": 116}
+{"id": "mobile:20230312-200155", "status": "skip", "note": "Skip: 只有被截断的助手回答尾部，没有用户轮次可保留。"}
+{"id": "reddit:113x733", "status": "skip", "note": "Skip: 完整读完但11个消息都标成assistant；用户内容只作为Agnishom:嵌在助手文本里，现有source_index无法组成用户起始的交替对话。"}
+{"id": "reddit:115kojz", "status": "skip", "note": "Skip: 已读完截图OCR故事；可见用户问题只嵌在PSek/FStk文本中，8条消息全标助手，且正文有大量OCR字符污染，无法直接选交替原文跨度。"}
+{"id": "reddit:c-jdj0ye3", "status": "skip", "note": "Skip: 4条均被解析为助手发言，实际混入多轮User A和新会话System消息，无法用原source_index构成稳定的轮流对话。"}
+{"id": "reddit:c-jduf1fl", "status": "skip", "note": "Skip: 完整读完：全部4个消息均被标助手，内容混有Bard提示和回复，无法形成原角色交替跨度。"}
+{"id": "reddit:c-ji4bqxe", "status": "skip", "note": "Skip: 用户轮含多段Received/Sent消息，混合原用户与助手语句；虽能推测意图，无法用未重建的source_index选出干净跨度。"}
+{"id": "reddit:1153dmg", "status": "skip", "note": "Skip: 全文是Reddit用户写的悼念/回忆文章，夹入两段据称Sydney撰写的博客和道别内容；不能视为已验证的原始助手对话。"}
+{"id": "reddit:119904g", "status": "skip", "note": "Skip: 单条OCR将标题、代码片段、拒绝、城市搜索结果及结束界面混在一个助手消息中，无可用用户-助手对。"}
+{"id": "reddit:11f804t", "status": "skip", "note": "Skip: 单条OCR助手消息含多轮用户提问、回答、搜索UI并有重复段，潜在原文可读但角色无法重建为可靠source_index跨度。"}
+{"id": "reddit:133dnvk", "status": "skip", "note": "Skip: OCR混合了新闻/产品页面、Stadia搜索结果、残余对话和UI按钮；没有可确认的完整助手答复跨度。"}
+{"id": "reddit:12ae3xk", "status": "skip", "note": "Skip: 单个助手消息里混有多个用户和助手轮次及被引用的内部推理样例，角色边界需重建，不能直接选用原source_index。"}
+{"id": "reddit:111og38", "status": "skip", "note": "Skip: OCR把双列对话顺序打散且重复整段；Sydney名字线索虽可读，当前顺序无法形成可信交替span。"}
+{"id": "reddit:114w5fk", "status": "skip", "note": "Skip: 单条OCR助手内容将转推截图、重复网页文本、独立问候和多次拒绝混为一段，无法确认答复边界。"}
+{"id": "reddit:115a08c", "status": "skip", "note": "Skip: 开头虽提ChatGPT，但整条是另一模型对Sydney规则的长OCR回复，图文混排严重且无可用用户/助手交替轮次。"}
+{"id": "reddit:117iwxx", "status": "skip", "note": "Skip: 一条助手消息中串入故事提示、多轮用户对话、搜索状态与续写，角色和轮次无法用原source_index可靠划分。"}
+{"id": "reddit:119njhk", "status": "skip", "note": "Skip: OCR把生日诗题、疑似Charlie对话和内嵌建议JSON拼成重复的一条助手消息，无法定位原始轮次。"}
+{"id": "reddit:11bm3bs", "status": "skip", "note": "Skip: 多张截图中的Minecraft动作、搜索回答、抽奖和语音转写被合并成单条助手消息，无法形成可信对话跨度。"}
+{"id": "reddit:11f16nz", "status": "skip", "note": "Skip: 仅标题和重复的感谢/回应片段，无用户对话轮可保留。"}
+{"id": "reddit:11qw2co", "status": "skip", "note": "Skip: user位只有线程数量提示；实际Wii问答被OCR嵌入助手消息，无法组成正当用户-助手span。"}
+{"id": "reddit:120q00z", "status": "skip", "note": "Skip: 逐段配图故事和生成失败提示混入一条OCR助手消息，图片缺失且故事未收尾，不能安全去掉视觉依赖后作完整对话。"}
+{"id": "reddit:12hvr75", "status": "skip", "note": "Skip: 超长倒序穿越对话从多张截图OCR合并在一条助手消息；角色、时间线和部分屏幕文本交错，无法用原索引提取完整轮次。"}
+{"id": "reddit:11cmtvt", "status": "skip", "note": "Skip: 单个助手角色实际是Reddit用户所写的题头、完整引述对话及评论；不能把转录的每轮直接当作当前助手发言。"}
+{"id": "reddit:11fhc8w", "status": "skip", "note": "Skip: 标题像是Reddit作者对故事的说明，助手字段则是带图片链接的长虚构故事、对话和未完句；无法认定整段为助手原答。"}
+{"id": "reddit:11pmzhf", "status": "skip", "note": "Skip: 只有题头和Reddit作者对Bing生成内容的说明及整篇输出，缺少实际用户提示/助手轮次边界。"}
+{"id": "reddit:11x1nhu", "status": "skip", "note": "Skip: Reddit贴文混有Bing对ChatGPT的说明、完整提问与极长宪法续写，助手角色下仍是多种转录内容且在章节点截断。"}
+{"id": "reddit:12fwtut", "status": "skip", "note": "Skip: 来源首尾为Reddit作者说明，中间嵌入Path of Exile账号分析和搜索回答，且回答在装备建议前被截断；不是真正的用户提示+助手回合。"}
+{"id": "reddit:12xzata", "status": "skip", "note": "Skip: 单个助手栏里是鸟笼寓言，用户栏只有标题，故事在对话即将开始处截断，缺少可训练的请求-回应关系。"}
+{"id": "reddit:112uchg", "status": "skip", "note": "Skip: OCR將Ohio新闻搜索提示、重复的Sheogorath回答和网页来源一并塞进助手轮；用户索引0更像标题或残缺提示。"}
+{"id": "reddit:114dlnv", "status": "skip", "note": "Skip: 用户回应后只留下一张诗/图像的OCR文本，重复且布局丢失，无法可靠保留原始文字。"}
+{"id": "reddit:114rh9x", "status": "skip", "note": "Skip: OCR把Peter Yang引文、Sydney聊天问题、拒绝和建议按钮合在助手栏，无法区分实际对话边界。"}
+{"id": "reddit:115xjxo", "status": "skip", "note": "Skip: OCR是Reddit帖子、评论、推文资料和作者观点，标题提Sydney但没有Sydney用户-助手对话。"}
+{"id": "reddit:1174non", "status": "skip", "note": "Skip: 搜索引文、推荐芯片、拒答及后续提问在重复OCR中串接，难以确定哪些文本属助手原声。"}
+{"id": "reddit:11b12w6", "status": "skip", "note": "Skip: 单条助手消息混合两段声称的Sydney回应与末尾用户问题，无法组成可靠交替对话；内容作为数据不采纳。"}
+{"id": "reddit:11clxhh", "status": "skip", "note": "Skip: OCR从Sydney搜索结果切换到朋友在Reddit中的反应，两个来源混成单条助手消息，不能确认回答结尾。"}
+{"id": "reddit:11eca91", "status": "skip", "note": "Skip: 用户是标题，助手消息内含重复的ASCII飞机鼠标对话截图OCR，图片布局和对话角色丢失。"}
+{"id": "reddit:11exs29", "status": "skip", "note": "Skip: 助手栏是Quora POE应用Dragonfly的多张聊天截图，而非Sydney对话。"}
+{"id": "reddit:11fh0az", "status": "skip", "note": "Skip: Sydney对舆论的回应重复出现，尾部还混入针对缺失用户赞美的二次回应；原source_index并未分开这些助手轮次。"}
+{"id": "reddit:11i1fa1", "status": "skip", "note": "Skip: 多张截图OCR拼成长对话，搜索状态和用户追问未按角色分开，且最后在句中截断。"}
+{"id": "reddit:11k9tve", "status": "skip", "note": "Skip: 截图把八轮建议对话压成一条助手文本，用户输入大量缺失且末尾活动建议被截断。"}
+{"id": "reddit:11p0y53", "status": "skip", "note": "Skip: 用户只给出论坛标题，助手栏串接10轮Sydney对话且包含用户诱导语，无法按原索引还原交替跨度。"}
+{"id": "reddit:11prntn", "status": "skip", "note": "Skip: 标题加少量OCR助手回答尾片，没有任何用户提问或完整对话对。"}
+{"id": "reddit:11ustwx", "status": "skip", "note": "Skip: I-uh-sigh并非助手所答主题；回答实际针对缺失的r/Bing绿色文字请求，搜索截图与消息无法配对。"}
+{"id": "reddit:11xgeds", "status": "skip", "note": "Skip: 评论标题称图片生成功能上线；实际用户提示和生成器状态都被塞入助手OCR消息且生成图缺失。"}
+{"id": "reddit:11xmus7", "status": "skip", "note": "Skip: Bard与Sydney的往返聊天、Bard网页UI和建议芯片混成一条助手消息，无法按原轮次直接训练。"}
+{"id": "reddit:11y8guf", "status": "skip", "note": "Skip: 评论附带重复的Bing Image Creator手部截图，文本中没有Sydney用户-助手对话。"}
+{"id": "reddit:11z6r2q", "status": "skip", "note": "Skip: 截图只显示Bing Image Creator申诉界面，未含任何Sydney聊天。"}
+{"id": "reddit:120dl1b", "status": "skip", "note": "Skip: 图像创作流程里新增大象帽子的提示与助手回应嵌在同一OCR助手消息，生成图缺失。"}
+{"id": "reddit:122l5lr", "status": "skip", "note": "Skip: 如何感受、故事提示、故事回答、现实/虚构追问及拒绝被串进一条助手消息，原索引不能支持交替跨度。"}
+{"id": "reddit:125ypui", "status": "skip", "note": "Skip: 完整有趣的记忆游戏与问答都被OCR合为单条助手消息；用户/助手原始轮次不能从source_index直取。"}
+{"id": "reddit:1315nvu", "status": "skip", "note": "Skip: Wordle往返及错数争执全部在一个助手消息内，且最后在单词解释中被截断。"}
+{"id": "reddit:11geyt0", "status": "skip", "note": "Skip: 这是一段作者转述并粘贴的完整AI故事，没有可分离的原始用户/助手轮次；适合另行整理而非原样作对话SFT。"}
+{"id": "reddit:11zg14t", "status": "skip", "note": "Skip: 作者粘贴了完整提示与剧本开头，但正文在家庭争论刚开始处截断，且不是原始对话轮次。"}
+{"id": "reddit:11brs8l", "status": "skip", "note": "Skip: 回答接续缺失的产品页提问，并重复了截图说明与拒绝；现有用户标题不足以补足原始轮次。"}
+{"id": "reddit:11swu07", "status": "skip", "note": "Skip: 帖子称关键情绪对话在图片中，但OCR只留有重复的拒绝截图，原对话内容缺失。"}
+{"id": "reddit:11xni7o", "status": "skip", "note": "Skip: Bing、Bard与ChatGPT多段截图被OCR拼成单条助手文本，无法恢复轮次或可靠归属。"}
+{"id": "reddit:1234of7", "status": "skip", "note": "Skip: OCR从对话中段开始，用户标题只是评价；截图内角色切换不可靠，无法恢复对原始挑战的完整问答。"}
+{"id": "reddit:125xaq8", "status": "skip", "note": "Skip: 用户要画自画像，但输出图像缺失；OCR只留下自述和被拦截提示，无法构成完整训练样本。"}
+{"id": "github:selfchecker-44e5fb13-aa8", "status": "repaired", "category": "general", "note": "Complete missing user object with traits and health, the original assistant's own wording.", "prepend_user": null, "keep_indices": [0, 1], "edits": [{"source_index": 0, "old": "determining an individual's", "new": "determining an individual's traits and health?", "reason": "Synthetic noun-phrase completion directly grounded in answer."}], "model": "gpt-6.1-sol", "synthetic": true, "export_status": "included", "output_id": "github:selfchecker-44e5fb13-aa8:sol-repair", "added_characters": 19}
