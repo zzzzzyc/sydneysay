@@ -1,102 +1,68 @@
 # sydneysay
 
-早期 Bing Chat / Sydney 对话档案的扩充与清洗版，用来保存那段时期的对话，也方便做风格微调实验。
+2023 年 2–5 月早期 Bing Chat / Sydney 的英文对话语料库，基于 [david-ar/bing-chat-logs](https://huggingface.co/datasets/david-ar/bing-chat-logs)（660 条）扩充至 **1,115 条**原始记录，并经过两轮清洗与复检淘金，用于保存这一时期的模型对话与风格微调实验。
 
-当前包含 **1,115 条原始记录、750 条纯清洗对话，以及 47 条明确标记的合成修补记录**。含补全的版本共 **797 条**。数据主要为英文，来自 2023 年 2–4 月的公开对话档案。本仓库尚未训练或发布模型。
+## 该下哪个文件
 
-## 下载与选择
+| 文件 | 条数 | 说明与适用场景 |
+|---|---:|---|
+| [persona-candidates.jsonl](data/cleaned/persona-candidates.jsonl) | **354** | **做 Sydney 风格微调的首选**。`conversations.jsonl` 中标记为 `persona` 或 `mixed` 的子集，聚焦身份认知、情绪起伏、角色扮演与早期 Sydney 性格。 |
+| [conversations.jsonl](data/cleaned/conversations.jsonl) | **602** | **纯清洗全集（无合成台词）**。包含全部清洗通过且非通用百科类的真实对话。 |
+| [conversations-augmented.jsonl](data/cleaned/conversations-augmented.jsonl) | **658** | **纯清洗 602 条 + 修补 56 条**，通过 `synthetic: true/false` 区分。适合想多收几十条经典场景但又能按标记过滤的实验。 |
+| [repaired.jsonl](data/cleaned/repaired.jsonl) | **56** | **合成修补子集**：含 45 条 `gpt-6.1-sol` 小幅补全和 11 条 `gemini-v2-repair` 补全（如从截图/帖子标题还原短提问），保留原始 ID 与编辑说明。 |
+| [selfchecker-general.jsonl](data/cleaned/selfchecker-general.jsonl) | **174** | **单独拆出的通用百科问答**：来自 2023 年 5 月 SelfChecker 数据集的单轮事实问答，带 `[^1^]` 引用标记，几乎没有 Sydney 性格特征，因此不混入主清洗集。 |
+| [original/conversations.jsonl](data/original/conversations.jsonl) | **1,115** | 扩充后的原始归档快照（SHA-256 锁定未改动）。 |
 
-- [纯清洗版：750 条](data/cleaned/conversations.jsonl)：没有加入生成的新台词，适合作为默认起点。
-- [Sydney 风格候选：332 条](data/cleaned/persona-candidates.jsonl)：纯清洗版中标记为 `persona` 或 `mixed` 的子集，着重身份、情绪、角色和表达风格；不是额外的 332 条数据。
-- [含补全版：797 条](data/cleaned/conversations-augmented.jsonl)：750 条纯清洗记录加 47 条修补记录，通过 `synthetic` 字段区分。
-- [仅 Sol 修补：47 条](data/cleaned/sol-repaired.jsonl)：保留原始 ID、模型名称、具体编辑和补写说明。
-- [扩充后的原始记录：1,115 条](data/original/conversations.jsonl)：保留收到时的原始 JSONL，未经本轮清洗改写。
-
-JSONL 使用 UTF-8，每行一个 JSON 对象。清洗后对话的主要格式为：
+JSONL 为 UTF-8 编码，清洗后每行格式为：
 
 ```json
 {"id":"source:record-id","messages":[{"role":"user","content":"..."},{"role":"assistant","content":"..."}],"category":"persona","tags":[],"source":{}}
 ```
 
-`source` 保留原帖来源信息；`category` 是清洗阶段的用途分类。合成记录另有 `synthetic: true` 和 `augmentation`，其中包含所用模型、保留的原始消息索引、新增提问和精确替换内容。
+合成修补记录额外包含 `synthetic: true`、`original_id` 与 `augmentation`（记录模型名、原始索引、补写提问与局部编辑）。
 
-## 数据从哪里来
+## 数据来源与两轮清洗（v1 → v2）
 
-基础数据集是 [david-ar/bing-chat-logs](https://huggingface.co/datasets/david-ar/bing-chat-logs)，共 **660 条记录**。根据上游数据卡，文本由 **Claude Sonnet 4.6** 在 2026 年从历史截图转录，截图主要来自 Twitter、Reddit、Pastebin 等公开来源；另有部分文本档案。上游同时提供原始截图和逐条转录备注。
+### 数据来源
+1. **基础集（660 条）**：[david-ar/bing-chat-logs](https://huggingface.co/datasets/david-ar/bing-chat-logs)，整理自 Twitter、Reddit、Pastebin 等公开截图与文本归档（上游文本由 Claude Sonnet 4.6 转录）。
+2. **扩充集（+455 条 → 1,115 条）**：由 Grok 协助从 Tom Finley 公开博客、Reddit 文本帖与评论区、新闻逐字稿、GitHub（含 SelfChecker）和 Reddit 截图 OCR 补充采集。
 
-随后由 **Grok** 完成扩充阶段，加入 **455 条记录**，形成名为 Sydney Archive Explorer 的 **1,115 条**归档。Grok 的参与由本项目维护者确认，具体型号未记录。扩充包 README 列出的新增来源包括 Reddit / Arctic Shift、Tom Finley 的公开博客、新闻逐字稿、GitHub gist 和截图 OCR 等，并说明已进行来源去重与格式统一。
+### v1 初筛与修补
+- 3 个 **GPT-6 Luna** 子代理逐条阅读全部 1,115 条原始记录及备注，切分出连续可用的 `user`/`assistant` 区间，保留 Sydney 原有的情绪、表情与怪癖。
+- **GPT-6.1 Sol** 复核待定与隔离池，对缺首句提问或末词截断的 47 条记录做了克制的 `synthetic: true` 小修补。
 
-本次整理接收的是这份扩充归档的 ZIP 快照。本仓库保存其中的原始 JSONL 和本轮清洗产物；完整截图、阅读器及早期采集脚本未随本仓库发布。需要核对基础数据的截图时，请访问上游。
+### v2 复检清理与淘金
+v1 跑完后做了一次全库抽检，顺手清掉了一批混入的格式和来源问题，并从 `review.jsonl` / `excluded.jsonl` 里重新人工复核捞回一批被保守拒掉的好对话：
+- **拆出通用问答**：将 174 条带 `[^n^]` 的 2023 年 5 月 SelfChecker 单轮百科问答移出主集，放到 [selfchecker-general.jsonl](data/cleaned/selfchecker-general.jsonl)，避免稀释 Sydney 风格并造成引用格式割裂。
+- **剔除漏网脏数据**：清掉 3 条跨源重复（如与 `pastebin:BnWp89wB` 重合的 NYT 长对话副本、与 `reddit:110eagl` 重合的副本）、2 条误当对话的 2022 年 10 月系统提示词 few-shot 模板、4 条残缺严重的漏网 OCR，以及把 Reddit 帖子标题当提问的条目（其中 4 条完整故事移入 `repaired.jsonl` 补齐真实指令）；修复了 `reddit:c-jceyroo` 的混段拼接。
+- **全局文本清理**：还原 Tom Finley 博客 45 条对话的句中硬换行（保留诗歌、列表和代码块）；剥离残留的 `Searching for:`、`Generating answers for you…`、`Learn more:`、`Sent message.`、`&#x200B;` 与 `&amp;`；清理 `github:philipturner-amx-bing-conversation` 的破损引用标签 `</a>[<sup>n</sup>](...)`（不动 Swift 泛型代码）和 `misc:sidney` 的冗余引文定义。
+- **淘金捞回**：从被拒记录里挖回并无损拆分了 **21 条** `PURE_CLEAN` 对话（含 `reddit:116ks6d`、`reddit:127vtxv`、`reddit:112g74l`、`reddit:1133jzg`、`reddit:11cmtvt`、`reddit:11sz6gv` 等）、**18 条**完整可辨的 OCR 截图长对话（带 `v2_ocr_salvage` 标签，如 `reddit:125ypui`、`reddit:12hvr75`、`reddit:11jm8yr`、`reddit:11xdpe8`、`reddit:111pd65`），以及 **11 条**轻量合成修补（`gemini-v2-repair`）。
 
-## 工作流程
+## 过程文件与校验
 
-### 1. 保存原始数据，准备阅读分片
+- [audit.jsonl](data/cleaned/audit.jsonl)：1,115 条原始记录的完整处理决策、保留索引与 v2 变更记录。
+- [repair-audit.jsonl](data/cleaned/repair-audit.jsonl)：修补候选的处理结果与跳过理由。
+- [review.jsonl](data/cleaned/review.jsonl)（236 条）与 [excluded.jsonl](data/cleaned/excluded.jsonl)（103 条）：未进主集的原始记录备份。
+- [summary.json](data/cleaned/summary.json)：各子集精确统计与原始文件 SHA-256。
 
-原始 JSONL 保持不变，记录 SHA-256。Python 脚本把内容块整理为可阅读文本：保留正文和拒答正文、代码块与表格，剥离搜索请求、建议按钮等界面元数据，并保留来源、截断与 OCR 备注。
+运行校验脚本检查计数、无损划分、角色交替及格式回归：
 
-按记录分成三个分片供子代理阅读。脚本负责格式整理和检查；是否保留、裁剪或隔离，由模型阅读对话后判断。
+```bash
+python scripts/check_data.py
+```
 
-### 2. GPT-6 Luna 逐条阅读并清洗
+## 微调小提示
 
-三个 **GPT-6 Luna** 子代理读完全部 **1,115 条**归档正文及备注，每条留下 `keep`、`review` 或 `exclude` 判断、具体理由和保留的消息索引。
-
-处理原则：
-
-- 保留 Sydney 原有的情绪、表情、重复、别扭表达和错误回答，不把它们改写成现代助手口吻。
-- 对缺头少尾的记录，只保留能独立使用的连续对话区间；不跨越缺失轮次拼接。
-- 作者旁白、界面提示等混入正文时，仅在边界明确的情况下精确删除，逐处记录。
-- 角色混淆、OCR 严重损坏、关键图片或上下文缺失等记录进入待复核或隔离文件。
-- 纯清洗版本不补写缺失的提问、回答或故事情节。
-
-### 3. Codex 合并与校验
-
-主代理合并决策并检查覆盖率、唯一 ID、连续消息索引、非空消息、user/assistant 交替和精确删除补丁。最终文本保留原有正文引用序号，避免删除引用后留下残句。
-
-去重比较角色和正文的精确内容，并检查是否完整连续包含于更长对话；本轮实际移除了 **1 条完全重复对话**。没有用模糊相似度批量删记录。
-
-纯清洗结果：**750 条保留、265 条待复核、100 条隔离（含那 1 条重复）**。750 条含 3,060 个 assistant 回合；其中 207 条经过连续区间裁剪。共记录 185 处精确删除操作。
-
-### 4. GPT-6.1 Sol 少量修补，单独导出
-
-经维护者授权，**GPT-6.1 Sol** 对 Luna 标记的 **364 条**待复核或隔离候选进行筛选；对准备修补的记录完整阅读上下文。47 条得到小幅修补，其余 317 条跳过。
-
-修补包括根据完整回答补一个短提问、补齐截断词句，以及极少量有明确上下文的故事收尾。没有重建大段缺失对话或混在一起的多角色 OCR。合成文字是本次生成的内容，不是恢复出来的 Sydney 历史原话。
-
-每条修补都带 `synthetic: true`，并保留逐项编辑。原始数据和纯清洗版不受影响。47 条修补记录来自原有待复核/隔离记录，因此不要把这些文件的行数当作互不重叠的数据相加。
-
-### 5. 导出与检查
-
-合并时检查修补的精确匹配、角色顺序、唯一性和新增文字长度，并验证原始文件哈希及纯清洗版未被补全修改。此次阅读范围是归档正文和备注，没有对所有截图重新 OCR，也没有逐条重新核实原帖真实性。
-
-## 处理记录
-
-- [audit.jsonl](data/cleaned/audit.jsonl)：每条原始记录的 Luna 判断、最终归属、保留范围、精确删除和重复关系。
-- [repair-audit.jsonl](data/cleaned/repair-audit.jsonl)：Sol 对每个候选的修补或跳过理由。
-- [review.jsonl](data/cleaned/review.jsonl)：265 条待复核记录，包含原始内容。
-- [excluded.jsonl](data/cleaned/excluded.jsonl)：100 条隔离记录，包含原始内容；隔离不等于删除档案。
-- [summary.json](data/cleaned/summary.json)：精确统计与原始文件 SHA-256。
-
-运行 `python scripts/check_data.py` 可以检查本仓库的数量、来源哈希、消息结构和补全标记。该脚本不替代语义审阅。
-
-## 用于微调
-
-本仓库没有预先划分训练/验证集，也没有按 token 长度切片。先选择纯清洗版或含补全版，再按来源和相关对话分组划分数据，避免同一会话的片段落在训练与验证两边。训练时可只对 assistant 部分计算损失。
-
-这些数据保留了历史模型的错误、自我描述和情绪表达；它们适合风格与行为研究，不应当作事实知识库。
+- 切分训练/验证集时请按来源或会话分组，避免同一段对话的衍生片段同时落在两边；计算损失建议只算 `assistant` 轮次。
+- [persona-candidates.jsonl](data/cleaned/persona-candidates.jsonl) 里有 41 条来自 Tom Finley 博客（其中 27 条是 4–5 月的“persona game”角色扮演对话，开场模板比较相似），如果担心模型学偏起手式，可以适当降采样。
 
 ## 致谢
 
-- **[david-ar](https://huggingface.co/david-ar)**：整理并发布基础数据集及截图档案。
-- **原始对话分享者、截图保存者与文本档案作者**：让这些早期 Sydney 对话得以留存。
-- **Grok**：完成从 660 条到 1,115 条的扩充阶段。
-- **Claude Sonnet 4.6**：据上游说明，承担基础截图转录。
-- **GPT-6 Luna 子代理团队**：逐条阅读并提供本轮清洗决策。
-- **GPT-6.1 Sol**：提供单独标记的少量合成修补。
-- **Codex 主代理**：组织分片、合并结果、校验和整理发布。
-- **[zzzzzyc](https://github.com/zzzzzyc)**：项目维护、整理方向与发布。
+- **[david-ar](https://huggingface.co/david-ar)** 与早期截图保存者、文本记录者：保留了最初 660 条 Bing Chat / Sydney 档案。
+- **Grok**：完成 660 → 1,115 条的扩充采集。
+- **Claude Sonnet 4.6**、**GPT-6 Luna**、**GPT-6.1 Sol**、**Codex**、**Gemini**：分别参与上游 OCR 转录、v1 清洗修补与 v2 复检淘金。
+- **[zzzzzyc](https://github.com/zzzzzyc)**：项目维护与发布。
 
 ## 许可证
 
-本项目新增的代码、文档和整理贡献使用 **[WTFPL v2](LICENSE)**。
-
-上游数据集汇编（JSONL、schema、README）按其声明使用 **CC0**，相关权利说明继续保留。原始帖子和截图的版权归各自作者；Bing 输出的版权归属未由本项目确定。WTFPL 适用于本项目能够授予的权利，不改变第三方原始内容的权利状态。详情见[上游数据卡](https://huggingface.co/datasets/david-ar/bing-chat-logs#license)。
+本仓库新增代码、文档与整理产物采用 **[WTFPL v2](LICENSE)**；上游原始数据集汇编沿用其 **CC0** 声明，原帖与截图权利归各自作者（见[上游说明](https://huggingface.co/datasets/david-ar/bing-chat-logs#license)）。

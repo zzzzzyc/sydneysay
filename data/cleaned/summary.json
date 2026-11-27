@@ -1,49 +1,31 @@
 {
+  "version": 2,
   "input_records": 1115,
   "fully_read_records": 1115,
-  "cleaned_records": 750,
-  "persona_candidates": 332,
-  "review_records": 265,
-  "excluded_records": 100,
-  "exact_duplicate_records_removed": 1,
-  "duplicate_kind_counts": {
-    "exact_dialogue": 1
-  },
-  "retained_messages": 6120,
-  "retained_assistant_messages": 3060,
-  "cropped_records": 207,
+  "cleaned_records": 602,
+  "selfchecker_general_records": 174,
+  "persona_candidates": 354,
+  "review_records": 236,
+  "excluded_records": 103,
+  "repaired_records": 56,
+  "sol_repaired_records": 45,
+  "v2_repaired_records": 11,
+  "augmented_records": 658,
+  "v2_salvaged_pure_clean": 21,
+  "v2_salvaged_ocr": 18,
+  "v2_salvaged_synthetic": 11,
+  "retained_messages": 6104,
+  "retained_assistant_messages": 3052,
   "category_counts": {
-    "persona": 252,
-    "general": 418,
-    "mixed": 80
+    "persona": 272,
+    "general": 248,
+    "mixed": 82
   },
-  "inline_citation_policy": "Preserved from original text; never remove a grammatical source reference.",
-  "exact_editorial_deletions": 185,
-  "worker_decision_counts": [
-    {
-      "exclude": 37,
-      "keep": 241,
-      "review": 94
-    },
-    {
-      "keep": 252,
-      "exclude": 28,
-      "review": 92
-    },
-    {
-      "exclude": 34,
-      "keep": 258,
-      "review": 79
-    }
-  ],
-  "original_sha256": "6fc8a8943a3be55606b06ae8e5f9d36fd8cebc5d7e2096afd9b141018e338b31",
-  "review_scope": "Full semantic reading of archived text and notes by three GPT-6 Luna agents; not a new OCR or source-authenticity audit.",
-  "repair_candidates_reviewed": 364,
-  "sol_repaired_records": 47,
-  "augmented_records": 797,
+  "repair_candidates_reviewed": 368,
   "repair_decision_counts": {
-    "skip": 317,
-    "repaired": 47
+    "skip": 312,
+    "repaired": 56
   },
-  "repair_scope": "Sol triaged Luna-flagged records; repaired small recoverable gaps after full context reading. Synthetic additions are explicitly marked and kept separate."
+  "original_sha256": "6fc8a8943a3be55606b06ae8e5f9d36fd8cebc5d7e2096afd9b141018e338b31",
+  "v2_notes": "Separated May 2023 SelfChecker general QA, removed cross-source dupes/system templates/bad OCR, unwrapped Tom Finley prose, stripped UI/HTML noise, and salvaged gold conversations from review/excluded."
 }
