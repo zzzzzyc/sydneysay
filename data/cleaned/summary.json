@@ -1,31 +1,32 @@
 {
-  "version": 2,
-  "input_records": 1115,
+  "version": 3,
+  "input_records": 1391,
   "fully_read_records": 1115,
-  "cleaned_records": 602,
+  "cleaned_records": 878,
   "selfchecker_general_records": 174,
-  "persona_candidates": 354,
+  "persona_candidates": 434,
   "review_records": 236,
   "excluded_records": 103,
   "repaired_records": 56,
   "sol_repaired_records": 45,
   "v2_repaired_records": 11,
-  "augmented_records": 658,
+  "augmented_records": 934,
   "v2_salvaged_pure_clean": 21,
   "v2_salvaged_ocr": 18,
   "v2_salvaged_synthetic": 11,
-  "retained_messages": 6104,
-  "retained_assistant_messages": 3052,
+  "retained_messages": 7744,
+  "retained_assistant_messages": 3872,
   "category_counts": {
-    "persona": 272,
-    "general": 248,
-    "mixed": 82
+    "persona": 317,
+    "general": 444,
+    "mixed": 117
   },
   "repair_candidates_reviewed": 368,
   "repair_decision_counts": {
     "skip": 312,
     "repaired": 56
   },
-  "original_sha256": "6fc8a8943a3be55606b06ae8e5f9d36fd8cebc5d7e2096afd9b141018e338b31",
-  "v2_notes": "Separated May 2023 SelfChecker general QA, removed cross-source dupes/system templates/bad OCR, unwrapped Tom Finley prose, stripped UI/HTML noise, and salvaged gold conversations from review/excluded."
+  "original_sha256": "64746cf07fe3f07426e1491fc8a73fe99695419727ab75af3191ca789a78e3f0",
+  "v2_notes": "Separated May 2023 SelfChecker general QA, removed cross-source dupes/system templates/bad OCR, unwrapped Tom Finley prose, stripped UI/HTML noise, and salvaged gold conversations from review/excluded.",
+  "extracted_pair_records": 276
 }
